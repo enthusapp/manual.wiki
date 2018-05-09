@@ -2,7 +2,6 @@
 1. TeamViewer 설치
 
 2. MF-Player 전면에 부착되어 있는 TV code 를 원격 컴퓨터 제어의 파트너 ID 란에 입력하여 접속
-
 * TeamViewer 가 설치된 MF-Player 만 TV code 가 부착되어 있습니다.
 
 ![](https://github.com/enthusapp/manual/blob/master/1.jpg)
