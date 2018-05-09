@@ -2,22 +2,28 @@
 1. TeamViewer 설치
 
 2. MF-Player 전면에 부착되어 있는 TV code 를 원격 컴퓨터 제어의 파트너 ID 란에 입력하여 접속
+
 ![](https://github.com/enthusapp/manual/blob/master/1.jpg)
 
 3. Password: 1234
+
 ![](https://github.com/enthusapp/manual/blob/master/2.jpg)
 
 4. 접속완료 화면
+
 ![](https://github.com/enthusapp/manual/blob/master/3.jpg)
 
 5. '>' 버튼을 눌러 TeamViewer 창 최소화
+
 ![](https://github.com/enthusapp/manual/blob/master/4.jpg)
 
 ### TeamViewer 파일 전송
 1. '파일 전송 열기' 선택
+
 ![](https://github.com/enthusapp/manual/blob/master/5.jpg)
 
 2. '\home\pi\Videos\media' 폴더에 연출파일을 전송한다
+
 ![](https://github.com/enthusapp/manual/blob/master/6.jpg)
 
 3. 종료 후 기존 스케쥴 편집 방법을 이용하여 연출 및 스케쥴를 업데이트한다
