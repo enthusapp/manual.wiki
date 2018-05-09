@@ -26,6 +26,8 @@
 
 2. '\home\pi\Videos\media' 폴더에 연출파일을 전송한다
 
+* 프로그램 업그레이드 시 호환성을 위해 '\home\pi\Videos\media'만 사용하도록 합니다.
+
 ![](https://github.com/enthusapp/manual/blob/master/6.jpg)
 
 3. 종료 후 기존 스케쥴 편집 방법을 이용하여 연출 및 스케쥴를 업데이트한다
