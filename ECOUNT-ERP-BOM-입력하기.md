@@ -7,6 +7,7 @@
     * BOM(소요량)조회 선택
 ![](https://github.com/enthusapp/manual/blob/master/ecount_erp_bom/품목등록시작.jpg)
     * BOM 입력
+
 ![](https://github.com/enthusapp/manual/blob/master/ecount_erp_bom/품목등록.jpg)
 
       * 품목등록 선택
