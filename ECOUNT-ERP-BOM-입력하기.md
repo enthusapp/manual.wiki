@@ -1,3 +1,5 @@
+![](https://github.com/enthusapp/manual/blob/master/ecount_erp_bom/2.jpg)
+
   * [[https://login.ecounterp.com/]] 접속
     * 회사 코드: 73932
     * 아이디 및 패스워드 -> 영업부 유한아 과장 문의
