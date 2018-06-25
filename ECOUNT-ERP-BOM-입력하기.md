@@ -8,6 +8,7 @@
 ![](https://github.com/enthusapp/manual/blob/master/ecount_erp_bom/품목등록시작.jpg)
     * BOM 입력
       * 품목등록 선택
+![](https://github.com/enthusapp/manual/blob/master/ecount_erp_bom/품목등록.jpg)
         * 품목코드
           * Hxxxxxxx <- H + 숫자 7자리
           * Fn 의 중복확인 버튼을 통해 마지막 품목코드를 확인
