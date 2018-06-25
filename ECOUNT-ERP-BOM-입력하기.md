@@ -21,10 +21,11 @@
         * 품목구분
           * 반제품 선택
     * 부품 입력
+![](https://github.com/enthusapp/manual/blob/master/ecount_erp_bom/부품입력.jpg)
       * BOM(소요량) 조회에서 Search 로 입력한 품목 검색
       * 품목 코드 클릭
       * BOM수정 화면 Pop-up 확인
-      * 품목코드란에 Part 명(부품명) 입력
+      * 품목코드란에 Part 명(부품명) 입력->엔터
       * 품목검색 리스트에서 선택
         * 품목코드가 Mxxxxxxx 인 부품만 선택
     * 신규 부품 입력
