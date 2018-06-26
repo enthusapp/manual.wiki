@@ -19,7 +19,8 @@
           * 일반적으로 EA 또는 SET 로 표시
         * 품목구분
           * 반제품 선택
-    * 부품 입력 ![](https://github.com/enthusapp/manual/blob/master/ecount_erp_bom/manual/부품입력.jpg)
+    * 부품 입력 
+![](https://github.com/enthusapp/manual/blob/master/ecount_erp_bom/manual/부품입력.jpg)
 
       * BOM(소요량) 조회에서 Search 로 입력한 품목 검색
       * 품목 코드 클릭
