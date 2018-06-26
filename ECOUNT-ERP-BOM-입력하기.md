@@ -28,7 +28,7 @@
       * 품목검색 리스트에서 선택
         * 품목코드가 Mxxxxxxx 인 부품만 선택
     * 신규 부품 입력
-
+![](https://github.com/enthusapp/manual/blob/master/ecount_erp_bom/신규부품.jpg)
 
       * BOM(소요량) 조회에서 Search 로 입력한 품목 검색
       * 품목 코드 클릭
