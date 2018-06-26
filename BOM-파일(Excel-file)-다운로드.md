@@ -6,4 +6,3 @@
 ![](https://github.com/enthusapp/manual/blob/master/ecount_erp_bom/품목등록시작.jpg)
   * BOM 다운로드
     * 품목코드 선택후 다운
-![](https://github.com/enthusapp/manual/blob/master/ecount_erp_bom/excel파일다운로드.jpg)
