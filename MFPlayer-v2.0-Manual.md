@@ -29,17 +29,17 @@
 ### 삭제
 삭제 버튼을 클릭하면 경고메시지와 함께 스케쥴이 삭제됩니다.
 
-![](https://github.com/enthusapp/manual/blob/master/mfplayer_v2/delete.gif)
+![](https://github.com/enthusapp/manual/blob/master/mfplayer_v2/delete.jpg)
 
 ### 활성화
 스케쥴을 지우지 않고 사용하지 않는 상태로 유지하려면 활성화 박스를 클릭해서 상태를 바꿉니다. 활성화 되지 않은 스케쥴은 정해진 시간에 재생되지 않습니다.
 
-![](https://github.com/enthusapp/manual/blob/master/mfplayer_v2/enable.gif)
+![](https://github.com/enthusapp/manual/blob/master/mfplayer_v2/enable.jpg)
 
 ### 시간 설정
 스케쥴 편집창을 스크롤해 내리면 월, 요일, 시간, 분 설정 버튼을 선택할 수 있습니다.
 
-![](https://github.com/enthusapp/manual/blob/master/mfplayer_v2/time.jpg)
+![](https://github.com/enthusapp/manual/blob/master/mfplayer_v2/time.gif)
 
 MFPlayer v2.0 은 반복 재생을 위한 시간을 설정합니다. 시간 설정 버튼이 선택되어 있는 시간에만 반복적인 재생을 합니다.
 
