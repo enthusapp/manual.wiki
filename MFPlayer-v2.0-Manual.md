@@ -37,13 +37,13 @@
 ![](https://github.com/enthusapp/manual/blob/master/mfplayer_v2/enable.jpg)
 
 ### 시간 설정
+#### MFPlayer v2.0 은 반복 재생을 위한 시간을 설정합니다. 시간 설정 버튼이 선택되어 있는 시간에만 반복적인 재생을 합니다.
+
 스케쥴 편집창을 스크롤해 내리면 월, 요일, 시간, 분 설정 버튼을 선택할 수 있습니다.
 
 ![](https://github.com/enthusapp/manual/blob/master/mfplayer_v2/time.gif)
 
-MFPlayer v2.0 은 반복 재생을 위한 시간을 설정합니다. 시간 설정 버튼이 선택되어 있는 시간에만 반복적인 재생을 합니다.
-
-예를 들어 매년 1월 일요일에만 저녁 6시에서 8시사이에 30동안만 미디어가 재생할 경우 아래의 그림과 같이 설정합니다.
+매년 1월 일요일에만 저녁 6시에서 8시사이에 30동안만 미디어가 재생할 경우 아래의 그림과 같이 설정합니다.
 
 ![](https://github.com/enthusapp/manual/blob/master/mfplayer_v2/time1.jpg)
 
@@ -79,10 +79,6 @@ MFPlayer v2.0 은 반복 재생을 위한 시간을 설정합니다. 시간 설�
 USB 메모리를 통해 미디어를 추가합니다. USB 메모리에 swf 파일을 복사하고 서버에 연결합니다. **미디어 추가** 버튼을 누르고 USB 메모리를 찾아 swf 파일을 선택합니다.
 
 ![](https://github.com/enthusapp/manual/blob/master/mfplayer_v2/media_add.gif)
-
-파일 복사가 완료되면 그림과 같이 알람 메시지가 뜹니다.
-
-![](https://github.com/enthusapp/manual/blob/master/mfplayer_v2/copy_done.jpg)
 
 스케쥴 편집 창에서 추가된 미디어 파일을 확인할 수 있습니다.
 
