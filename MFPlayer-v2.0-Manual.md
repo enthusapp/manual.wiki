@@ -4,7 +4,7 @@
 ![](https://github.com/enthusapp/manual/blob/master/mfplayer_v2/schedule_edit_open.gif)
 
 ### 미디어 선택
-미디어 제목을 클릭하면 선택가능한 미디어 파일 리스트가 표시됩니다. 스케쥴을 추가하면 기본으로 rainbow.swf 가 선택되어 있고, 아래 메인 메뉴의 미디어 추가 버튼을 통해 미디어 파일을 리스트에 추가할 수 있습니다. 미디어 추가는 [아래 미디어 추가](https://github.com/enthusapp/manual/wiki/MFPlayer-v2.0-Manual#미디어 추가) 설명을 참조하십시요.
+미디어 제목을 클릭하면 선택가능한 미디어 파일 리스트가 표시됩니다. 스케쥴을 추가하면 기본으로 rainbow.swf 가 선택되어 있고, 아래 메인 메뉴의 미디어 추가 버튼을 통해 미디어 파일을 리스트에 추가할 수 있습니다. 미디어 추가는 [아래 미디어 추가](https://github.com/enthusapp/manual/wiki/MFPlayer-v2.0-Manual#%EB%AF%B8%EB%94%94%EC%96%B4-%EC%B6%94%EA%B0%80) 설명을 참조하십시요.
 
 ![](https://github.com/enthusapp/manual/blob/master/mfplayer_v2/media_choose.gif)
 
