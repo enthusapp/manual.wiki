@@ -3,9 +3,9 @@
     * 아이디 및 패스워드 -> 영업부 유한아 과장 문의
   * 메뉴 -> 재고1 -> 생산/외주 -> BOM(소요량) 선택
     * BOM(소요량)조회 선택
-![](https://github.com/enthusapp/manual/blob/master/ecount_erp_bom/품목등록시작.jpg)
+![](https://github.com/enthusapp/manual/blob/master/ecount_erp_bom/input_item_start.jpg)
     * BOM 입력                       
-![](https://github.com/enthusapp/manual/blob/master/ecount_erp_bom/품목등록.jpg)
+![](https://github.com/enthusapp/manual/blob/master/ecount_erp_bom/input_item.jpg)
 
       * 품목등록 선택
         * 품목코드
@@ -20,7 +20,7 @@
         * 품목구분
           * 반제품 선택
     * 부품 입력 
-![](https://github.com/enthusapp/manual/blob/master/ecount_erp_bom/BOM입력.jpg)
+![](https://github.com/enthusapp/manual/blob/master/ecount_erp_bom/BOM_input.jpg)
 
 
       * BOM(소요량) 조회에서 Search 로 입력한 품목 검색
@@ -30,7 +30,7 @@
       * 품목검색 리스트에서 선택
         * 품목코드가 Mxxxxxxx 인 부품만 선택
     * 신규 부품 입력
-![](https://github.com/enthusapp/manual/blob/master/ecount_erp_bom/신규부품.jpg)
+![](https://github.com/enthusapp/manual/blob/master/ecount_erp_bom/new_item.jpg)
 
       * BOM(소요량) 조회에서 Search 로 입력한 품목 검색
       * 품목 코드 클릭
